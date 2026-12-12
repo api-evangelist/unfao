@@ -72,7 +72,7 @@ The Food and Agriculture Organization (FAO) of the United Nations operates FAOST
 
 Everything profiled for FAO FAOSTAT is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unfao/](https://apis.io/providers/unfao/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (24)
 
 - [FAOSTAT Bulk Download API](https://apis.io/apis/unfao/faostat-bulk-download-api/) — API for bulk downloading complete datasets for any FAOSTAT domain as zipped CSV files. The catalog endpoint lists all available datasets with download URLs…
 - [FAO FAOSTAT Catalog API](https://apis.io/apis/unfao/unfao-catalog-api/) — Browse available bulk datasets
@@ -81,6 +81,23 @@ Everything profiled for FAO FAOSTAT is published on APIs.io rather than in this 
 - [FAO FAOSTAT Domains API](https://apis.io/apis/unfao/unfao-domains-api/) — Operations for browsing available FAOSTAT domains and groups
 - [FAO FAOSTAT Downloads API](https://apis.io/apis/unfao/unfao-downloads-api/) — Download complete domain datasets as ZIP archives
 - [FAO FAOSTAT Metadata API](https://apis.io/apis/unfao/unfao-metadata-api/) — Operations for retrieving dataset and indicator metadata
+- [FAO FAOSTAT Admin API](https://apis.io/apis/unfao/unfao-admin-api/) — The admin API from FAO FAOSTAT, for admin.
+- [FAO FAOSTAT AI Review API](https://apis.io/apis/unfao/unfao-ai-review-api/) — The ai-review API from FAO FAOSTAT, for ai-review.
+- [FAO FAOSTAT Analytics API](https://apis.io/apis/unfao/unfao-analytics-api/) — The analytics API from FAO FAOSTAT, for analytics.
+- [FAO FAOSTAT Conversations API](https://apis.io/apis/unfao/unfao-conversations-api/) — The conversations API from FAO FAOSTAT, for conversations.
+- [FAO FAOSTAT Debug API](https://apis.io/apis/unfao/unfao-debug-api/) — Operational endpoints for on-call use; not part of the public contract. Authenticated like the rest of the API but may change without notice.
+- [FAO FAOSTAT Documents API](https://apis.io/apis/unfao/unfao-documents-api/) — Direct document operations: list/browse, fetch a single enriched record, compute facet counts, find similar documents, bulk-export to CSV/PDF, summarize via…
+- [FAO FAOSTAT Farmers API](https://apis.io/apis/unfao/unfao-farmers-api/) — The farmers API from FAO FAOSTAT, for farmers.
+- [FAO FAOSTAT Filters API](https://apis.io/apis/unfao/unfao-filters-api/) — Read-only vocabularies that back the search filters: countries, regions, domains, keywords, type-of-texts, basins, languages, primary subjects, regional…
+- [FAO FAOSTAT Health API](https://apis.io/apis/unfao/unfao-health-api/) — The Health API from FAO FAOSTAT, for health.
+- [FAO FAOSTAT Hitl API](https://apis.io/apis/unfao/unfao-hitl-api/) — The hitl API from FAO FAOSTAT, for hitl.
+- [FAO FAOSTAT Knowledge API](https://apis.io/apis/unfao/unfao-knowledge-api/) — The knowledge API from FAO FAOSTAT, for knowledge.
+- [FAO FAOSTAT Messages API](https://apis.io/apis/unfao/unfao-messages-api/) — The messages API from FAO FAOSTAT, for messages.
+- [FAO FAOSTAT Ops API](https://apis.io/apis/unfao/unfao-ops-api/) — Liveness, readiness, operator-only diagnostics, and internal-tier operational reports (`GET /v1/reports/*`).
+- [FAO FAOSTAT Reports API](https://apis.io/apis/unfao/unfao-reports-api/) — The reports API from FAO FAOSTAT, for reports.
+- [FAO FAOSTAT Search API](https://apis.io/apis/unfao/unfao-search-api/) — Keyword, semantic and AI-assisted document search. `POST /v1/search` is the workhorse: it accepts an optional natural-language query plus a structured…
+- [FAO FAOSTAT SheGrows WhatsApp Chatbot API](https://apis.io/apis/unfao/unfao-shegrows-whatsapp-chatbot-api-api/) — The SheGrows WhatsApp Chatbot API API from FAO FAOSTAT, for shegrows whatsapp chatbot api.
+- [FAO FAOSTAT Webhooks API](https://apis.io/apis/unfao/unfao-webhooks-api/) — The webhooks API from FAO FAOSTAT, for webhooks.
 
 ### Published properties
 
@@ -90,21 +107,32 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Unfao Agentic Access](https://apis.io/agentic-access/unfao/unfao-agentic-access/)
+- [FAO FAOSTAT Agentic Access](https://apis.io/agentic-access/unfao/unfao-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
 - [FAOSTAT Data Record](https://apis.io/schemas/unfao/data-record/)
 - [FAOSTAT Domain](https://apis.io/schemas/unfao/domain/)
+- [AreaDetail](https://apis.io/schemas/unfao/unfao-area-detail/)
+- [AreaListResponse](https://apis.io/schemas/unfao/unfao-area-list-response/)
+- [CatalogResponse](https://apis.io/schemas/unfao/unfao-catalog-response/)
+- [DataResponse](https://apis.io/schemas/unfao/unfao-data-response/)
+- [DimensionMembersResponse](https://apis.io/schemas/unfao/unfao-dimension-members-response/)
+- [DimensionsResponse](https://apis.io/schemas/unfao/unfao-dimensions-response/)
+- [DomainListResponse](https://apis.io/schemas/unfao/unfao-domain-list-response/)
+- [DomainMetadata](https://apis.io/schemas/unfao/unfao-domain-metadata/)
+- [FlagListResponse](https://apis.io/schemas/unfao/unfao-flag-list-response/)
+- [GroupsAndDomainsResponse](https://apis.io/schemas/unfao/unfao-groups-and-domains-response/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Faostat Context](https://apis.io/jsonld/unfao/faostat-context/)
 - [Faostat Dataset Context](https://apis.io/jsonld/unfao/faostat-dataset/)
+- [Unfao Context](https://apis.io/jsonld/unfao/unfao-context/)
 
 #### Examples (2)
 
@@ -124,17 +152,25 @@ Postman and Open Collection request collections.
 - [FAOSTAT Bulk Download Catalog Downloads API](https://apis.io/collections/unfao/open-unfao-downloads-api/)
 - [FAOSTAT Bulk Download Catalog Metadata API](https://apis.io/collections/unfao/open-unfao-metadata-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [FAO FAOSTAT Catalog Api Certification Overlay](https://apis.io/overlays/unfao/unfao-catalog-api-certification-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [FAO FAOSTAT — jsonschema rules](https://apis.io/rules/unfao/unfao-jsonschema-spectral-rules/)
+- [FAO FAOSTAT API Rules](https://apis.io/rules/unfao/unfao-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Unfao Domain Security](https://apis.io/security/unfao/unfao-domain-security/)
+- [FAO FAOSTAT Authentication](https://apis.io/security/unfao/unfao-authentication/)
+- [FAO FAOSTAT Domain Security](https://apis.io/security/unfao/unfao-domain-security/)
 
 #### Plans and pricing (1)
 
@@ -154,11 +190,59 @@ What the API costs to run, by operation.
 
 - [Finops](https://apis.io/finops/unfao/finops/)
 
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.fao.org/faostat/en/)
+
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 24.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 60.3 |
+| Contract governance | 9.8 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 4.3 |
+
+**Agent readiness 32.1** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | na |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 4.9** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/unfao/](https://apis.io/providers/unfao/).
 
 ## How this profile is made
 
