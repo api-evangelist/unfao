@@ -72,7 +72,7 @@ The Food and Agriculture Organization (FAO) of the United Nations operates FAOST
 
 Everything profiled for FAO FAOSTAT is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unfao/](https://apis.io/providers/unfao/)** — or go straight to one of the APIs or properties below.
 
-### APIs (24)
+### APIs (7)
 
 - [FAOSTAT Bulk Download API](https://apis.io/apis/unfao/faostat-bulk-download-api/) — API for bulk downloading complete datasets for any FAOSTAT domain as zipped CSV files. The catalog endpoint lists all available datasets with download URLs…
 - [FAO FAOSTAT Catalog API](https://apis.io/apis/unfao/unfao-catalog-api/) — Browse available bulk datasets
@@ -81,23 +81,6 @@ Everything profiled for FAO FAOSTAT is published on APIs.io rather than in this 
 - [FAO FAOSTAT Domains API](https://apis.io/apis/unfao/unfao-domains-api/) — Operations for browsing available FAOSTAT domains and groups
 - [FAO FAOSTAT Downloads API](https://apis.io/apis/unfao/unfao-downloads-api/) — Download complete domain datasets as ZIP archives
 - [FAO FAOSTAT Metadata API](https://apis.io/apis/unfao/unfao-metadata-api/) — Operations for retrieving dataset and indicator metadata
-- [FAO FAOSTAT Admin API](https://apis.io/apis/unfao/unfao-admin-api/) — The admin API from FAO FAOSTAT, for admin.
-- [FAO FAOSTAT AI Review API](https://apis.io/apis/unfao/unfao-ai-review-api/) — The ai-review API from FAO FAOSTAT, for ai-review.
-- [FAO FAOSTAT Analytics API](https://apis.io/apis/unfao/unfao-analytics-api/) — The analytics API from FAO FAOSTAT, for analytics.
-- [FAO FAOSTAT Conversations API](https://apis.io/apis/unfao/unfao-conversations-api/) — The conversations API from FAO FAOSTAT, for conversations.
-- [FAO FAOSTAT Debug API](https://apis.io/apis/unfao/unfao-debug-api/) — Operational endpoints for on-call use; not part of the public contract. Authenticated like the rest of the API but may change without notice.
-- [FAO FAOSTAT Documents API](https://apis.io/apis/unfao/unfao-documents-api/) — Direct document operations: list/browse, fetch a single enriched record, compute facet counts, find similar documents, bulk-export to CSV/PDF, summarize via…
-- [FAO FAOSTAT Farmers API](https://apis.io/apis/unfao/unfao-farmers-api/) — The farmers API from FAO FAOSTAT, for farmers.
-- [FAO FAOSTAT Filters API](https://apis.io/apis/unfao/unfao-filters-api/) — Read-only vocabularies that back the search filters: countries, regions, domains, keywords, type-of-texts, basins, languages, primary subjects, regional…
-- [FAO FAOSTAT Health API](https://apis.io/apis/unfao/unfao-health-api/) — The Health API from FAO FAOSTAT, for health.
-- [FAO FAOSTAT Hitl API](https://apis.io/apis/unfao/unfao-hitl-api/) — The hitl API from FAO FAOSTAT, for hitl.
-- [FAO FAOSTAT Knowledge API](https://apis.io/apis/unfao/unfao-knowledge-api/) — The knowledge API from FAO FAOSTAT, for knowledge.
-- [FAO FAOSTAT Messages API](https://apis.io/apis/unfao/unfao-messages-api/) — The messages API from FAO FAOSTAT, for messages.
-- [FAO FAOSTAT Ops API](https://apis.io/apis/unfao/unfao-ops-api/) — Liveness, readiness, operator-only diagnostics, and internal-tier operational reports (`GET /v1/reports/*`).
-- [FAO FAOSTAT Reports API](https://apis.io/apis/unfao/unfao-reports-api/) — The reports API from FAO FAOSTAT, for reports.
-- [FAO FAOSTAT Search API](https://apis.io/apis/unfao/unfao-search-api/) — Keyword, semantic and AI-assisted document search. `POST /v1/search` is the workhorse: it accepts an optional natural-language query plus a structured…
-- [FAO FAOSTAT SheGrows WhatsApp Chatbot API](https://apis.io/apis/unfao/unfao-shegrows-whatsapp-chatbot-api-api/) — The SheGrows WhatsApp Chatbot API API from FAO FAOSTAT, for shegrows whatsapp chatbot api.
-- [FAO FAOSTAT Webhooks API](https://apis.io/apis/unfao/unfao-webhooks-api/) — The webhooks API from FAO FAOSTAT, for webhooks.
 
 ### Published properties
 
@@ -109,7 +92,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [FAO FAOSTAT Agentic Access](https://apis.io/agentic-access/unfao/unfao-agentic-access/)
 
-#### JSON Schema (12)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
@@ -118,7 +101,6 @@ The data models the API reads and writes.
 - [AreaDetail](https://apis.io/schemas/unfao/unfao-area-detail/)
 - [AreaListResponse](https://apis.io/schemas/unfao/unfao-area-list-response/)
 - [CatalogResponse](https://apis.io/schemas/unfao/unfao-catalog-response/)
-- [DataResponse](https://apis.io/schemas/unfao/unfao-data-response/)
 - [DimensionMembersResponse](https://apis.io/schemas/unfao/unfao-dimension-members-response/)
 - [DimensionsResponse](https://apis.io/schemas/unfao/unfao-dimensions-response/)
 - [DomainListResponse](https://apis.io/schemas/unfao/unfao-domain-list-response/)
@@ -165,11 +147,10 @@ Spectral rulesets for the provider's contracts.
 - [FAO FAOSTAT — jsonschema rules](https://apis.io/rules/unfao/unfao-jsonschema-spectral-rules/)
 - [FAO FAOSTAT API Rules](https://apis.io/rules/unfao/unfao-rules/)
 
-#### Security (2)
+#### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [FAO FAOSTAT Authentication](https://apis.io/security/unfao/unfao-authentication/)
 - [FAO FAOSTAT Domain Security](https://apis.io/security/unfao/unfao-domain-security/)
 
 #### Plans and pricing (1)
@@ -194,7 +175,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.fao.org/faostat/en/)
+- [Website](https://www.fao.org/home/en/)
 
 ## API Evangelist rating
 
